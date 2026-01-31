@@ -1,3 +1,7 @@
+.wiki-toc {
+  display: none;
+}
+
 <p align="justify">Eu, Frederick Gomes Leite criei este GitHub (https://github.com/frederickexp/arvoregenealogicadaminhafamilia) para reproduzir capturas online com o Archive.today (https://archive.ph/) e Wayback Machine (https://web.archive.org/), também capturas online de capturas online, de postagens públicas do Facebook, que faço no meu álbum Arvore genealógica da minha família (<a href="https://web.facebook.com/media/set?vanity=frederickexp&set=a.2935662879959514">https://web.facebook.com/media/set?vanity=frederickexp&set=a.2935662879959514</a>), com o intuito de conseguir encontrar mais familiares através da divulgação por toda internet, pois tenho parentes espalhados pelo Brasil e o mundo, e a internet possibilita um alcance global.</p>
 
 Capturas online permanentes com o Archive.Today de capturas online permanentes com o Wayback Machine, usando um servidor de capturas online para capturar o outro, carregando direto de servidores do Archive.Today no meu GitHub (https://github.com/frederickexp/arvoregenealogicadaminhafamilia/tree/main):
